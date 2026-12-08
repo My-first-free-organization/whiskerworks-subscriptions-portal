@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 169
-- subscriptions-portal: maintenance and dependency updates (2026-12-07 14:06)
+## Sprint 170
+- subscriptions-portal: maintenance and dependency updates (2026-12-08 07:55)
