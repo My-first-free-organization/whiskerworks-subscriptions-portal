@@ -1,4 +1,4 @@
 # Changelog
 
-## 0.4.0
-- subscriptions improvements batch 3
+## Sprint 180
+- subscriptions-portal: maintenance and dependency updates (2026-12-11 14:10)
